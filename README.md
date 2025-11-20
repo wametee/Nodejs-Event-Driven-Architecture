@@ -102,7 +102,7 @@ app/
 
 1. **Clone the repository**
 ```bash
-git clone <repository-url>
+git clone https://github.com/wametee/Nodejs-Event-Driven-Architecture
 cd nodejs-event-driven
 ```
 
@@ -139,11 +139,11 @@ Create a `.env` file with the following variables:
 PORT=4000
 NODE_ENV=development
 TZ=UTC
-MONGODB_URI=mongodb://localhost:27017/petsmart
-JWT_SECRET=your-super-secret-jwt-key
-JWT_EXPIRES_IN=7d
+MONGODB_URI=
+JWT_SECRET=
+JWT_EXPIRES_IN=
 CORS_ORIGIN=http://localhost:3000
-SESSION_SECRET=petsmart-session-secret-change-this-in-production
+SESSION_SECRET=
 ```
 
 ## 📡 Event-Driven Architecture Examples
